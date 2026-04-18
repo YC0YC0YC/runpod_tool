@@ -112,6 +112,4 @@ GitHub SSH 和 npm 持久化这两步是每次都会执行的前置动作。
 - 如果 `/workspace/.bootstrap/ssh-key/` 下没有私钥，脚本只会打一行 warn，然后继续装 Codex 和 Claude，不会因为 SSH 没配好就整个退出。
 - `.gitignore` 已经把 `ssh-key/` 下的密钥排除了。往这个仓库提交东西之前自己再扫一眼，别把 key push 出去。
 
-## License
 
-MIT，随便用。有更好的写法欢迎开 PR。
